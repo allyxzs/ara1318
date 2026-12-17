@@ -1,0 +1,117 @@
+[
+  {
+    "id": "carta-avo",
+    "title": "Grandmother's letter",
+    "year": 1958,
+    "tags": [
+      "family",
+      "migration"
+    ],
+    "people": [
+      "Rosa",
+      "Manuel"
+    ],
+    "places": [
+      "Lisbon"
+    ]
+  },
+  {
+    "id": "foto-porto",
+    "title": "Harbour photograph",
+    "year": 1962,
+    "tags": [
+      "migration",
+      "work"
+    ],
+    "people": [
+      "Manuel"
+    ],
+    "places": [
+      "Lisbon",
+      "Santos"
+    ]
+  },
+  {
+    "id": "passagem",
+    "title": "Ship ticket stub",
+    "year": 1961,
+    "tags": [
+      "migration",
+      "travel"
+    ],
+    "people": [
+      "Rosa",
+      "Manuel"
+    ],
+    "places": [
+      "Santos"
+    ]
+  },
+  {
+    "id": "receita-bolo",
+    "title": "Orange cake recipe",
+    "year": 1975,
+    "tags": [
+      "family",
+      "food"
+    ],
+    "people": [
+      "Rosa"
+    ],
+    "places": [
+      "Santos"
+    ]
+  },
+  {
+    "id": "diario-escola",
+    "title": "School diary",
+    "year": 1988,
+    "tags": [
+      "school",
+      "family"
+    ],
+    "people": [
+      "Clara"
+    ],
+    "places": [
+      "Santos"
+    ]
+  },
+  {
+    "id": "bilhete-teatro",
+    "title": "Theatre ticket",
+    "year": 1994,
+    "tags": [
+      "culture"
+    ],
+    "people": [
+      "Clara",
+      "João"
+    ],
+    "places": [
+      "São Paulo"
+    ]
+  },
+  {
+    "id": "cartao-postal",
+    "title": "Postcard from the mountains",
+    "year": 2001,
+    "tags": [
+      "travel"
+    ],
+    "people": [
+      "João"
+    ],
+    "places": [
+      "Campos do Jordão"
+    ]
+  },
+  {
+    "id": "chave-antiga",
+    "title": "Unlabelled brass key",
+    "year": null,
+    "tags": [],
+    "people": [],
+    "places": []
+  }
+]
